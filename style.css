@@ -1,0 +1,911 @@
+
+
+
+*{
+    padding: 0;
+    margin: 0;
+
+}
+:root{
+    --font: "Jost", sans-serif;
+    --color:rgb(243, 244, 246)
+
+}
+
+.nav{
+    width: 100%;
+    height: 100px;
+    background-color: rgb(247, 247, 247);
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    font-family: var(--font);
+    font-weight: 400;
+    background-color: var(--color);
+}
+.logo img{
+    width: 90px;
+    height: 40px;
+    margin-left: 30px;
+}
+.nav ul{
+    display: flex;
+    gap: 30px;
+    list-style: none;
+    
+}
+.main1 button{
+height: 50px;
+width: 150px;
+background-color: black;
+color: white;
+border: none;
+border-radius: 7px;
+margin-right: 30px;
+}
+.main1 button:hover{
+    background-color: rgba(0, 0, 0, 0.902);
+    opacity: 1px;
+color: white;
+cursor: pointer;
+}
+.main1{
+    display: flex;
+    gap: 15px;
+    font-size: 25px;
+     justify-content: center
+    ;
+    align-items: center;
+}
+
+.main1 .circle{
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background-color: rgb(255, 255, 255);
+    align-items: center;
+    display: flex;
+    justify-content: center;
+    cursor: pointer;
+}
+
+
+.a{
+    width: 100%;
+    height: 630px;
+    background-color: rgb(247, 247, 247);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.a .a1{
+    width: 50%;
+    height: 600px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 20px;
+   
+}
+.a1 h2{
+    font-family: var(--font);
+    font-size: 90px;
+    margin-left: 100px;
+    width: 400px;
+    line-height: 80px;
+}
+.a1 img{
+    height: 80px;
+    width: 80px;
+    margin-top: -97px;
+    margin-left: 60%;
+}
+.a1 p{
+    width: 500px;
+    margin-left: 100px;
+    font-family:var(--font) ;
+    font-size: 18px;
+}
+.a1 button{
+    height: 50px;
+width: 150px;
+background-color: black;
+color: white;
+border: none;
+border-radius: 7px;
+}
+.a1 button:hover{
+    background-color: rgba(0, 0, 0, 0.774);
+    cursor: pointer;
+}
+.a1 .btn{
+    display: flex;
+    margin-left: 100px;
+    gap: 20px;
+}
+.btn .bt1{
+     background-color: black;
+    color:white;
+}
+.btn .bt2{
+    background-color: white;
+    color: black;
+}
+.btn .bt2:hover{
+    background-color: rgba(120, 120, 120, 0.064);
+    cursor: pointer;
+}
+.a .a2{
+    width: 50%;
+    height: 600px;
+    
+}
+.a2 img{
+    width: 80%;
+    height: 500px;
+    margin-top: 60px;
+}
+ .b{
+    width: 100% ;
+    height: 200px;
+ }
+ .b h1{
+      font-family: var(--font);
+    font-size: 40px;
+    margin-left: 35%;
+    margin-top: 60px;
+    line-height: 80px;
+ }
+ .b p{
+      
+    margin-left: 35%;
+    font-family:var(--font) ;
+    font-size: 18px;
+    color: darkgray;
+ }
+  .main{
+        width: 100%;
+        margin: 0 auto;
+        margin-top: 60px;        
+        text-align: center;
+      }
+      .main .lest{
+         display: flex;
+        justify-content: center;
+        gap: 40px;        
+       
+      }
+      .main .lest div{
+        width: 350px;
+        height: 400px;
+        box-shadow: 2px 2px 6px 3px #e9e4e4;
+      }
+      .one img{
+        height: 40%;
+        width: 65%;
+        margin-top: 20px;
+      }
+      .main .lest div button{
+        outline: none;
+        padding: 15px 18px;
+        margin-top: 10px;
+        background:rgba(0, 0, 0, 0.774);
+        color:white;
+        border-radius:10px ;
+        cursor: pointer;
+      }
+      /* .main .lest div button:hover{
+        background: transparent;
+        cursor: pointer;
+      } */
+     .one  h2{
+        margin-top: 10%;
+        font-family: var(--font);
+        font-size: 30px;
+      }
+     .one p{
+        margin-top: 8px;
+        color: darkgray;
+        font-size: 19px;
+        text-align: start;
+        margin-left: 30px;
+      font-family: var(--font);
+     }
+     .c{
+        width: 100%;
+        height: 600px;
+        background-color: var(--color);
+        margin-top: 120px;
+          display: flex;
+    justify-content:space-between;
+     }
+     .c1{
+        width: 50%;
+        height:600px;
+     }
+     .c1 img{
+        width: 97%;
+        height:580px ;
+        margin-left: 40px;
+     }
+     .c .c2{
+    width: 50%;
+    height: 600px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 20px;
+   
+}
+.c2 h2{
+    font-family: var(--font);
+    font-size: 48px;
+    margin-left: 100px;
+    /* width: 400px; */
+    line-height: 80px;
+}
+
+.c2 p{
+  
+    margin-left: 100px;
+    font-family:var(--font) ;
+    font-size: 18px;
+    color: rgb(153, 151, 151);
+}
+.c2 button{
+    height: 50px;
+width: 150px;
+background-color: rgb(0, 0, 0);
+font-size: 18px;
+color: white;
+border: none;
+margin-left: 104px;
+border-radius: 7px;
+cursor: pointer;
+}
+    .d{
+    width: 100% ;
+    height: 200px;
+ }
+ .d h1{
+      font-family: var(--font);
+    font-size: 50px;
+    margin-left: 35%;
+    margin-top: 80px;
+    line-height: 80px;
+ }
+ .d p{
+      
+    margin-left: 35%;
+    font-family:var(--font) ;
+    font-size: 19px;
+    color: rgb(141, 138, 138);
+ }
+   
+      .main2{
+        width: 100%;
+        height: 550px;
+      /* background-color: rgb(247, 247, 247); */
+        display: flex;
+        justify-content: center;
+        list-style: none;
+        align-items: center;
+        gap: 50px;
+      }
+      .main2 .lest1{
+        width: 350px;
+        height: 400px;
+       /* background-color: rgb(247, 247, 247); */
+         box-shadow: 2px 2px 6px 3px #e9e4e4;
+        display: flex;
+        flex-direction: column;
+        gap: 40px;
+        justify-content: center;
+        position: relative;
+      
+      }
+      .main2 .lest3{
+        display: flex;
+        gap: 40px;
+        justify-content: space-between;  
+      }
+      .lest1 h4{
+        color: grey;
+        text-align: start;
+        margin-left: 20px;
+      }
+      .lest1 h3{
+        font-size: 25px;
+        width: 100px;
+        text-align: start;
+        margin-left: 20px;
+        font-family: var(--font);
+      }
+      .lest1 p{
+        width: 300px;
+        color: grey;
+        margin-left: 20px;
+        text-align: start;
+      }
+      .lest1 .lest2{
+        display: flex;
+        justify-content: center;
+        gap: 25px;
+        align-items: start;
+      }
+      .lest2 button{
+           height: 50px;
+width: 120px;
+border: none;
+border-radius: 5px;
+background-color: rgb(0, 0, 0);
+font-size: 15px;
+margin-right: 85px;
+color: white;
+cursor: pointer;
+      }
+      .lest1 img{
+        width: 200px;
+        position: absolute;
+        height: 230px;
+        margin-left: 150px;
+        margin-bottom: 270px;
+      }
+      .lest2 h3{
+        font-size: 20px;
+        margin-top: 10px;
+          margin-left: 30px;
+      }
+     .e{
+    width: 100%;
+    height: 630px;
+    background-color: rgb(247, 247, 247);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.e .e1{
+    width: 50%;
+    height: 600px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 20px;
+   
+}
+.e1 h2{
+    font-family: var(--font);
+    font-size: 60px;
+    margin-left: 150px;
+    width: 400px;
+    line-height: 80px;
+}
+.e1 p{
+    width: 500px;
+    margin-left: 150px;
+    font-family:var(--font) ;
+    font-size: 18px;
+}
+.e1 button{
+    height: 50px;
+width: 240px;
+font-size: 15px;
+background-color: black;
+color: white;
+margin-left: 150px;
+border: none;
+border-radius: 7px;
+}
+.e .e2{
+    width: 50%;
+    height: 600px;
+    
+}
+.e2 img{
+    width: 70%;
+    height: 550px;
+    margin-top: 60px;
+    margin-left: 70px;
+}
+ .f{
+    width: 100% ;
+    height: 150px;
+ }
+ .f h1{
+      font-family: var(--font);
+    font-size: 50px;
+    margin-left: 35%;
+    margin-top: 80px;
+    line-height: 80px;
+ }
+ .f p{
+      
+    margin-left: 35%;
+    font-family:var(--font) ;
+    font-size: 19px;
+    color: rgb(141, 138, 138);
+ }
+ .f1{
+    width: 100%;
+    height: 80px;
+    
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 0px;
+    /* position: relative; */
+ }
+   .f2 img{
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    align-items:center;
+    /* position: absolute; */
+    gap: 30px;
+   }
+   .f4{
+    height: 70px;
+    border-left: 2px solid;
+    margin-left: 30px;
+    color: gray;
+   }
+   .f3 h4{
+    margin-left: 20%;
+    font-size: 27px;
+   }
+  
+   .f3 p{
+    font-size: 15px;
+   margin-left: 30px;
+   
+   }
+   .g{
+        width: 100%;
+        margin: 0 auto;
+        margin-top: 60px;        
+        text-align: center;
+      }
+      .g .g1{
+         display: flex;
+        justify-content: center;
+        gap: 40px;        
+       
+      }
+      .g .g1 div{
+        width: 350px;
+        height: 440px;
+        box-shadow: 2px 2px 6px 3px #e9e4e4;
+      }
+      .g2 img{
+        height: 200px;
+        width: 100%;
+        
+      }
+       .g2  h2{
+        margin-top: 10%;
+        font-family: var(--font);
+        font-size: 20px;
+        margin-left: -50px;
+      }
+      /* .g2 div i{
+        color: yellow;
+      } */
+     .g2 p{
+        margin-top: 10px;
+        color: darkgray;
+        margin-left: 30px;
+      font-family: var(--font);
+      font-size: 18px;
+      text-align: start;
+     }
+      .h{
+    width: 100%;
+    height: 300px;
+    background-color: rgb(247, 247, 247);
+    display: flex;
+    margin-top: 80px;
+    justify-content: center;
+    align-items: center;
+}
+.h .h1{
+    width: 50%;
+    height: 600px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 20px;
+   
+}
+.h1 img{
+    height: 70px;
+    width: 150px  ;
+    margin-top: -40px;
+  margin-left: -50px;
+}
+.h1 ul{
+    width: 500px;
+    margin-left: -50px;
+    margin-top: 30px;
+    font-family:var(--font) ;
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    list-style: none;
+    font-size: 18px;
+ 
+}
+
+.h .h2{
+    width: 20%;
+    height: 300px;
+    font-family: var(--font);
+    margin-top: 7px;
+    display: flex;
+    flex-direction: column;
+ 
+}
+.h2 h2{
+    font-size: 20px;
+    /* margin-left: 10%; */
+    margin-top: 30%;
+}
+.h2 input{
+        
+        padding: 10px 10px;
+background-color: white;
+color: gray;
+border: 2px solid gray;
+margin-top: 25px;
+text-align: center;
+border-radius: 7px;
+
+}
+
+@media screen and (max-width:640px){
+    .nav{
+        flex-direction: column;
+        gap: 30px;
+        justify-content: flex-start;
+        margin-top: 0;
+      
+    }
+    .logo{
+        height: 60px;
+        width: 70%;
+        margin-left: 40%;
+    }
+     .nav ul{
+       
+        gap: 15px;
+     }
+   .main1{
+    margin-left: 50px;
+   }
+       .a{
+        width: 100%;
+        height: 500px;
+        flex-wrap: wrap;
+        display: flex;
+       
+        
+    }
+    .a .a1{
+        width: 99%;
+       margin-left: 10px;
+        gap: 10px;
+    }
+    .a1 h2{
+        width: 90%;
+        font-size: 42px;
+        margin-left:20px;
+        gap: 0px;
+      margin-top:-20px ;
+       
+    }
+    /* .a1 img{
+        height: 50px;
+        width: 50px ;
+    } */
+    .a1 p{
+        width: 90%;
+                margin-left: 20px;
+                margin-top:-20px ;
+                 /* width: 350px; */
+    }
+     .btn{
+        width: 90%;
+          flex-direction: column;
+        gap: 30px;
+        justify-content: flex-start;
+        margin-top: 9px;
+
+    }
+    .a1 .bt1{
+        width: 90%;
+     margin-left: -65px;
+     font-size: 18px;   
+    }
+    .a1 .bt2{
+        width: 90%;
+        margin-left: -65px;
+        font-size: 18px;
+    }
+    .a .a2{
+        width: 100%;
+      margin-top:-160px ;
+    }
+    .a2 img{
+        width: 450px;
+        height: 400px;
+        margin-top: 40px;
+       
+    }
+    .b{
+        width: 100%;
+        height: 130px;
+          margin-top: 450px;
+    }
+    .b h1{
+      
+          width: 90%;
+        font-size: 29px;
+        margin-left:40px;
+    
+        
+    }
+    .b p{
+        width: 98%;
+                margin-left: 30px;
+                font-size: 16px; 
+    }
+    .main .lest {
+         width:99%;
+          flex-direction: column;
+        gap: 30px;
+        justify-content: flex-start;
+        margin-top: 0;
+    }
+    .one {
+        width: 700px;
+        margin-left: 10%;
+    }
+   
+   .c{
+        width: 100%;
+        height: 620px;
+        flex-wrap: wrap;
+        display: flex;
+       margin-top:70px ;
+        
+    }
+     .c .c1{
+        width: 100%;
+      margin-top:20px ;
+      margin-left: 10px;
+    }
+    .c1 img{
+        width: 300px;
+        height: 330px;
+    }
+    .c .c2{
+        width: 99%;
+       margin-left: 10px;
+        gap: 10px;
+    }
+    .c2 h2{
+        width: 90%;
+        font-size: 25px;
+        margin-left:10px;
+        gap: 0px;
+      margin-top:-900px ;
+       
+    }
+     .c2 p{
+        width: 90%;
+                margin-left: 20px;
+                margin-top:-20px ;
+                 /* width: 350px; */
+    }
+    .c2 button{
+        margin-left: 20px;
+    }
+    .d{
+        width: 100%;
+        height: 130px;
+          margin-top: 30px;
+    }
+    .d h1{
+      
+          width: 90%;
+        font-size: 30px;
+        margin-left:60px;
+        margin-top:-10px  ;
+        
+    }
+    .d p{
+        width: 98%;
+                margin-left: 50px;
+                font-size: 15px; 
+    }
+    .main2{
+        display: flex;
+    }
+     .main2 .lest3 {
+         width:90%;
+          flex-direction: column;
+          
+        gap: 40px;
+        justify-content: flex-start;
+        margin-top: 900px;
+    }
+    .lest1 {
+        width: 90%;
+        margin-left: 20px;
+       
+        /* margin-top:800px ; */
+    }
+    .lest1 img{
+      height: 180px;
+      width: 150px;
+      margin-left: 190px;
+      margin-top: 3px;
+    }
+     .e{
+        width: 100%;
+        height: 750px;
+        flex-wrap: wrap;
+        display: flex;
+       margin-top: 900px;
+        
+    }
+    .e .e1{
+        width: 99%;
+       margin-left: 10px;
+        gap: 10px;
+    }
+   
+    .e1 h2{
+        width: 90%;
+        font-size: 24px;
+        margin-left:20px;
+        gap: 0px;
+      margin-top:-270px ;
+       
+    }
+    .e1 p{
+        width: 90%;
+                margin-left: 20px;
+                color: gray;
+                margin-top:-20px ;
+                font-size: 15px;
+                 /* width: 350px; */
+    }
+     .e1 button{
+        
+        width: 50%;
+          flex-direction: column;
+        gap: 30px;
+        justify-content: flex-start;
+        margin-top: 9px;
+        margin-left:20px ;
+    }
+
+    .e .e2{
+        width: 100%;
+      margin-top:-160px ;
+    }
+  
+    .e2 img{
+        width: 300px;
+        height: 350px;
+        margin-top: -100px;
+    }
+    .f{
+        width: 100%;
+        height: 130px;
+          margin-top: 30px;
+    }
+    .f h1{
+      
+          width: 90%;
+        font-size: 30px;
+        margin-left:20%;
+        margin-top:-10px  ;
+        
+    }
+    .f p{
+        width: 98%;
+                margin-left: 50px;
+                font-size: 15px; 
+    }
+     .f1 img{
+      width: 30px;
+      height: 30px;
+    }
+
+    .f3 p{
+    font-size: 12px;
+    }
+    .f3 h4{
+      font-size: 20px;
+    }
+     .f3 .fa-star{
+      margin-left: 3px;
+      margin-top: 20px;
+      color: yellow;
+    }
+ .g .g1 {
+         width:99%;
+          flex-direction: column;
+        gap: 30px;
+        justify-content: flex-start;
+        margin-top: 0;
+    }
+   
+    .g2 {
+        width: 700px;
+        margin-left: 10%;
+    }
+    .g2 .fa-star{
+      margin-left: 3px;
+      margin-top: 20px;
+      color: yellow;
+    }
+    .h{
+        width: 100%;
+        height: 450px;
+        flex-wrap: wrap;
+        display: flex;
+   
+        
+    }
+    .h .h1{
+        width: 99%;
+       margin-left: 30%;
+        gap: 10px;
+        
+      margin-top:-60% ;
+    }
+    
+    .h1 img{
+        width: 40%;
+        height: 70px;
+        margin-top: 140px;
+    }
+    .h1 ul{
+       display: flex;
+        gap: 20px;
+        justify-content:center;
+        list-style: none;
+        font-size: 15px;
+        margin-left:-150px ;
+     margin-top:20px ;
+        
+    }
+    .h2{
+      width: 100%;
+      height: 200px;
+      
+    }
+    .h2 h2{
+        width: 90%;
+        font-size: 20px;
+        margin-left:-30px;
+        margin-top:-150% ;
+        
+       
+    }
+  
+     .h2 input{
+       width: 300px;
+        
+          flex-direction: column;
+        gap: 30px;
+        font-size: 20px;
+        justify-content: flex-start;
+        margin-top:9px;
+        margin-left:-120px ;
+    }
+
+    
+}
